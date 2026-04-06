@@ -2,6 +2,7 @@ import PC from "../assets/projects/Pc.png";
 import { ArrowUpRight } from "lucide-react";
 import kalai from '../assets/projects/Kalai.png';
 import westauro from '../assets/projects/westauro.png';
+import fin from "../assets/projects/mobile.png";
 
 const Project = () =>{
     return(
@@ -50,10 +51,26 @@ const Project = () =>{
                       <div className="absolute top-0 right-0 h-full w-full bg-black/20 opacity-0 group-hover:opacity-100 rounded z-1 "></div>
 
                      <div>
-                        <h3 className="text-white font-machina font-[300] text-2xl p-2" >E-Commerce Website</h3>
-                      <p className="text-white font-montserrat pl-2 md:block hidden">Designed and developed a functional e-commerce website with structured frontend implementation.</p>
+                        <h3 className="text-white font-machina font-[300] text-2xl p-2" >E-Commerce Design</h3>
+                      <p className="text-white font-montserrat pl-2 md:block hidden">An e-commerce design focused on effortless shopping and smooth user flow.
+Simple, clean, and user-centered.</p>
                      </div>
                     </div>
+                    <div className=" relative group bg-white/20 backdrop-blur-md rounded-xl overflow-hidden p-4">
+                      <img src={fin} alt="FinTech" className="w-full h-[220px] object-cover" />
+                      {/*Hover icon*/}
+                      <a href="https://www.figma.com/design/paoKztg2PXMZkye8OMaWlV/FinTech?node-id=0-1&t=AV95C3ishLp10lln-0"  className=" absolute top-4 right-4 p-3 rounded-full z-10 bg-white/20  backdrop-blur-md text-white opacity-0 scale-90 group-hover:opacity-100 group-hover:scale-100 transition-all duration-300 ">
+                        <ArrowUpRight className="w-5 h-5" />
+                      </a>
+                      <div className="absolute top-0 right-0 h-full w-full bg-black/20 opacity-0 group-hover:opacity-100 rounded z-1 "></div>
+
+                     <div>
+                        <h3 className="text-white font-machina font-[300] text-2xl p-2" >Personal Finance & Goal Tracking App</h3>
+                      <p className="text-white font-montserrat pl-2 md:block hidden">A user-centric FinTech application designed to track expenses, manage savings, and achieve financial goals.
+Focused on intuitive UI/UX to simplify everyday money management.</p>
+                     </div>
+                    </div>
+                    
                     
             </div>
         </div>

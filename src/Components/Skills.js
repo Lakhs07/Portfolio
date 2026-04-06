@@ -19,9 +19,9 @@ const Skills = () =>{
 
     const baseStyle = "px-10 py-2 rounded-full transition-all duration-300";
 
-    const activestyle = "bg-black border-2 border-white text-white";
+    const activestyle = "bg-white text-black ";
 
-    const inactivestyle = "bg-white text-black";
+    const inactivestyle = "bg-black border-2 border-white text-white";
 
 
 

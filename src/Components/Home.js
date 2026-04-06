@@ -21,6 +21,7 @@ const Home = () =>{
             </nav>
       </div>
       <div className="container flex flex-col justify-center items-center text-white min-h-[90vh]">
+        <p className='font-monument text-center text-2xl text-neon pb-4'>Hi , I'm Lakshmi Priya J</p>
   <p className="font-monument text-center text-4xl">
     Designer by Heart, Coder by Choice
   </p>
